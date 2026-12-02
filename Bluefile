@@ -1,6 +1,8 @@
 package("bidama-fuuin", "0.1.0")
 
 packages("bidamas")
+catalog("bidamas/CATALOG.md")
+coverage("gen/test-beside.b")
 
 check("synod", "tests/synod.b", ["tests"])
 check("heni-mutations", "gen/heni-gate.b", ["bidamas", "heni"])
