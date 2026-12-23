@@ -3,5 +3,5 @@
 
   inputs.blue.url = "github:pleme-io/blue";
 
-  outputs = { blue, ... }: blue.lib.project { src = ./.; };
+  outputs = { blue, ... }: blue.lib.project { src = ./.; host = "threshold"; };
 }
